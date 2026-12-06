@@ -311,7 +311,7 @@ $ ./pipeline --status
 [  OK  ] extraction ............ 7 dépôts, 15 appels API
 [  OK  ] transformation ........ 6 langages, 17 commits sur 30 jours
 [  OK  ] chargement ............ assets/pipeline-fr.svg, data/history.csv
-[ INFO ] dernière exécution .... 2026-12-05 05:55 UTC (run #15)
+[ INFO ] dernière exécution .... 2026-12-06 05:43 UTC (run #16)
 ```
 <!--PIPELINE:END-->
 
