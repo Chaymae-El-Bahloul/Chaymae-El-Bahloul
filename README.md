@@ -311,7 +311,7 @@ $ ./pipeline --status
 [  OK  ] extract ...... 7 repositories, 15 API calls
 [  OK  ] transform .... 6 languages, 17 commits in 30 days
 [  OK  ] load ......... assets/pipeline-en.svg, data/history.csv
-[ INFO ] last run ..... 2026-12-07 06:04 UTC (run #17)
+[ INFO ] last run ..... 2026-12-08 09:44 UTC (run #18)
 ```
 <!--PIPELINE:END-->
 
