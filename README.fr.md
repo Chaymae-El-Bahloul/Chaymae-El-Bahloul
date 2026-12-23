@@ -308,10 +308,10 @@ Git / GitHub, Docker, Ubuntu, WSL, VirtualBox, VS Code
 ```text
 $ ./pipeline --status
 
-[  OK  ] extraction ............ 7 dépôts, 15 appels API
-[  OK  ] transformation ........ 6 langages, 13 commits sur 30 jours
+[  OK  ] extraction ............ 8 dépôts, 17 appels API
+[  OK  ] transformation ........ 8 langages, 42 commits sur 30 jours
 [  OK  ] chargement ............ assets/pipeline-fr.svg, data/history.csv
-[ INFO ] dernière exécution .... 2026-12-22 05:28 UTC (run #32)
+[ INFO ] dernière exécution .... 2026-12-23 04:43 UTC (run #33)
 ```
 <!--PIPELINE:END-->
 
