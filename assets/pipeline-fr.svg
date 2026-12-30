@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 130" width="1000" height="130" role="img" aria-label="Pipeline de données en direct qui reconstruit ce profil chaque jour : extraction depuis l'API GitHub, transformation avec Python, chargement dans ce README">
+<rect width="1000" height="130" rx="12" fill="#090B10"/>
+<text x="30" y="52" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="34" fill="#00D9FF" font-weight="700" text-anchor="start" >8</text>
+<text x="30" y="76" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="16" fill="#8492A6" font-weight="400" text-anchor="start" >projets publics</text>
+<text x="240" y="52" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="34" fill="#00D9FF" font-weight="700" text-anchor="start" >11</text>
+<text x="240" y="76" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="16" fill="#8492A6" font-weight="400" text-anchor="start" >commits, 30 jours</text>
+<text x="450" y="52" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="34" fill="#00D9FF" font-weight="700" text-anchor="start" >8</text>
+<text x="450" y="76" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="16" fill="#8492A6" font-weight="400" text-anchor="start" >langages classés</text>
+<text x="670" y="39" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="15" fill="#EAF2F8" font-weight="400" text-anchor="start" >Python</text>
+<rect x="815" y="30" width="53" height="8" rx="4" fill="#00C9A7"/>
+<text x="970" y="39" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="14" fill="#8492A6" font-weight="400" text-anchor="end" >53.3%</text>
+<text x="670" y="65" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="15" fill="#EAF2F8" font-weight="400" text-anchor="start" >Jupyter Notebook</text>
+<rect x="815" y="56" width="31" height="8" rx="4" fill="#00C9A7"/>
+<text x="970" y="65" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="14" fill="#8492A6" font-weight="400" text-anchor="end" >31.0%</text>
+<text x="670" y="91" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="15" fill="#EAF2F8" font-weight="400" text-anchor="start" >HTML</text>
+<rect x="815" y="82" width="9" height="8" rx="4" fill="#00C9A7"/>
+<text x="970" y="91" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="14" fill="#8492A6" font-weight="400" text-anchor="end" >8.8%</text>
+<text x="30" y="112" font-family="SFMono-Regular,Consolas,'Liberation Mono',monospace" font-size="13" fill="#8492A6" font-weight="400" text-anchor="start" >dernière exécution 2026-12-30 04:52 UTC  |  n°40  |  dernier push : BlastRadius-Plus</text>
+</svg>
