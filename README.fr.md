@@ -309,9 +309,9 @@ Git / GitHub, Docker, Ubuntu, WSL, VirtualBox, VS Code
 $ ./pipeline --status
 
 [  OK  ] extraction ............ 8 dépôts, 17 appels API
-[  OK  ] transformation ........ 8 langages, 11 commits sur 30 jours
+[  OK  ] transformation ........ 8 langages, 12 commits sur 30 jours
 [  OK  ] chargement ............ assets/pipeline-fr.svg, data/history.csv
-[ INFO ] dernière exécution .... 2027-01-01 05:17 UTC (run #42)
+[ INFO ] dernière exécution .... 2027-01-02 04:46 UTC (run #43)
 ```
 <!--PIPELINE:END-->
 
